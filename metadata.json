@@ -1,0 +1,6 @@
+{
+  "name": "Sunil Car Racing",
+  "description": "Race 1 vs 3 cars across 10 scenic 500 km roads and 50 levels, collect coins while driving, unlock the next round every 5 wins, and buy 20 cars at tiered prices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
